@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/Pratham2511/Verbis-Intelligent-Database-Assistant/security/advisories
+    about: Select Report a vulnerability on the Advisories page to send a private report.
+  - name: Documentation & Usage Guide
+    url: https://github.com/Pratham2511/Verbis-Intelligent-Database-Assistant#readme
+    about: Check the README for setup, commands, configuration, and troubleshooting before opening an issue.

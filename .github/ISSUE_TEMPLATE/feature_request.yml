@@ -1,0 +1,44 @@
+name: Feature Request
+description: Suggest an improvement or new capability for Verbis
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea for improving Verbis? Please describe the problem you are trying to solve and how you envision it working.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow or limitation does this feature address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature, command, setting, or behavior you would like to see.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area affected
+      options:
+        - Terminal Assistant & Slash Commands
+        - SQL / NoSQL Generation & Execution
+        - Schema Explorer, ER Diagram & Text2Schema
+        - Query Tree, Business Glossary & Robustness Tests
+        - Database Connections & Privacy Shield
+        - Documentation
+        - Other
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered & additional context
+      description: Any workarounds, examples, or references that would help evaluate this request.
